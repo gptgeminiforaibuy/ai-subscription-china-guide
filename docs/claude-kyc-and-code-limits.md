@@ -10,7 +10,7 @@ Claude 登录时要求验证码、功能入口要求身份验证、Claude Code �
 | Claude 内出现身份验证入口 | 从 Claude 登录后的官方入口发起验证，按页面提示使用本人证件。Anthropic 使用 Persona 提供身份验证服务。 |
 | 证件无法提交或验证失败 | 记录错误、时间、验证类型和所用设备，去官方帮助中心排查。证件只在官方验证流程中上传，联系支持时先描述问题。 |
 
-账号或地区资格不满足时，向服务商核对当前政策。请保管验证码、证件照片和会话凭据，并通过 Claude 的官方入口确认验证状态。 [Claude 身份验证说明](https://support.claude.com/en/articles/14328960-identity-verification-on-claude)
+账号或地区资格不满足时，向服务商核对当前政策。请自己保管验证码、证件照片和登录信息。验证进度可以在 Claude 的官方页面查看。 [Claude 身份验证说明](https://support.claude.com/en/articles/14328960-identity-verification-on-claude)
 
 ## Claude Code 提示用量不足
 

@@ -2,7 +2,7 @@
 
 Check availability for your location and account before paying. Then confirm who bills you, which account receives the subscription, and who can issue a receipt. This guide is for readers in mainland China. Each provider sets its own rules for access, account eligibility, and billing. [OpenAI’s region guidance](https://help.openai.com/en/articles/9131992-chatgpt-and-api-services-in-unsupported-countries-and-territories)
 
-[Read the Chinese guide](../../README.md)
+[Read the Chinese guide](../../README.md) · [Verbatim error messages reference (20 codes)](./error-codes-reference.md)
 
 ## Compare payment routes
 
@@ -33,7 +33,7 @@ OpenAI gift cards currently require an eligible US location and an account bille
 
 Ask the finance team which supplier, currency, and documents it accepts. If it requires a mainland Chinese electronic ordinary invoice, confirm the issuing entity, invoice description, and payment details before placing the order. Test a small purchase, verify that the intended team member has access, then submit the actual receipt or invoice through your normal workflow.
 
-For third-party purchases, confirm account ownership, the permissions needed to fulfill the order, and what happens if the subscription ends early. Keep passwords, one-time codes, recovery codes, and session tokens private. Record renewal ownership and offboarding steps for company-managed accounts.
+If you buy through a third party, ask which account gets the subscription, what access the seller needs and what happens if the plan ends early. Keep your sign-in details private, including passwords, one-time codes and recovery codes. For a company account, agree on who handles renewals and what to do when someone leaves the team.
 
 ## Who maintains this guide
 
