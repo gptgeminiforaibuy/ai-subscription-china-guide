@@ -4,7 +4,7 @@
 
 本手册面向中国大陆读者。各家服务的可用范围以官方地区清单及实际账号资格为准。付款方式、订阅管理和使用资格需要分别核对。
 
-**English** · [AI subscription and troubleshooting guide](./docs/en/subscribe-from-china.md)
+**English** · [AI subscription and troubleshooting guide](./docs/en/subscribe-from-china.md) · **Русский** · [Оплата без зарубежной карты (USDT)](./docs/ru/subscribe-without-foreign-card.md)
 
 ## 先按问题找答案
 
