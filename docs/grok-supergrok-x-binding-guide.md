@@ -6,6 +6,8 @@
 
 [返回中文总目录](../README.md) · [20 条高频精确报错速查](./error-codes-reference.md) · [英文完整指南](./en/subscribe-from-china.md)
 
+![Grok 全系档位与 X Premium+ 绑定边界及 3DS 排障指南 — gptgemini.com](./images/04-grok-supergrok-vs-x-premium.png)
+
 ---
 
 ## 1. SuperGrok 独立订阅 vs. X Premium+：别买重复了

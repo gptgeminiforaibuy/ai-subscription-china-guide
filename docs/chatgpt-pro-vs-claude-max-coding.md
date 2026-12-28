@@ -6,6 +6,8 @@
 
 [返回中文总目录](../README.md) · [Claude 验证与 Claude Code 限额排查](./claude-kyc-and-code-limits.md) · [ChatGPT Plus 核验清单](./chatgpt-plus-verification-checklist.md)
 
+![ChatGPT Pro (100/200/500) vs Claude Max 5x / Ultra 20x 重度编程选型对照 — gptgemini.com](./images/03-chatgpt-pro-vs-claude-max.png)
+
 ---
 
 ## 1. 高阶编程档位核心差异对照

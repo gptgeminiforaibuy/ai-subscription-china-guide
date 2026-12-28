@@ -6,6 +6,8 @@
 
 [English Guide](../en/subscribe-from-china.md) · [简体中文总目录](../../README.md) · [Русский гайд](../ru/subscribe-without-foreign-card.md)
 
+![台灣與港澳無海外信用卡訂閱四大 AI：4 種付款路徑與防封核驗 — gptgemini.com](../images/05-tw-hk-ai-payment-paths.png)
+
 ---
 
 ## 1. 四種常見訂閱與付款途徑比較

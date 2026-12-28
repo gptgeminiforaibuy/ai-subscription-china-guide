@@ -6,6 +6,8 @@
 
 [返回中文总目录](../README.md) · [Gemini 家庭组与个人直充对比](./gemini-family-group-vs-personal.md) · [20 条高频精确报错速查](./error-codes-reference.md)
 
+![Google Antigravity 429 限流排查与 Gemini Ultra 5x (20TB) / 20x (30TB) 升级机制 — gptgemini.com](./images/02-antigravity-429-gemini-ultra.png)
+
 ---
 
 ## 1. 先分清 429 限流属于哪一层闸门

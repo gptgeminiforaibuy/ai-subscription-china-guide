@@ -4,6 +4,8 @@
 
 [English Main Guide](./subscribe-from-china.md) · [20 Error Codes Reference](./error-codes-reference.md) · [中文总目录](../../README.md) · [繁體中文指南](../zh-tw/subscribe-without-foreign-card.md) · [Русский гайд](../ru/subscribe-without-foreign-card.md)
 
+![2026 High-Tier AI Subscription Matrix & Payment Verification — gptgemini.com](../images/01-ai-high-tier-matrix-en.png)
+
 ---
 
 ## 1. Cross-Vendor Tier Matrix (Official USD vs. Live CNY Catalogs)
