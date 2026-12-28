@@ -11,6 +11,7 @@
 | 遇到的问题 | 排查入口 |
 | --- | --- |
 | 屏幕上出现具体英文报错（如 `Your card has been declined`、`HTTP 429 RESOURCE_EXHAUSTED`、`5-hour limit reached`、`family group` 锁区） | [20 条高频精确报错原文速查](./docs/error-codes-reference.md) |
+| 无外币卡购买 ChatGPT Plus / Pro：核验支付宝、USDT、原号免密、实时价格与游客查单 | [ChatGPT Plus 公开核验清单](./docs/chatgpt-plus-verification-checklist.md) |
 | ChatGPT 拒绝银行卡，或银行发来通知后仍显示 Free | [ChatGPT 支付与订阅状态排查](./docs/chatgpt-card-declined-fix.md) |
 | Claude 要求手机号或身份验证，或 Claude Code 用量见底 | [Claude 验证与 Claude Code 限额](./docs/claude-kyc-and-code-limits.md) |
 | Gemini 提示地区不可用，或想确认家庭组和个人订阅的差别 | [Gemini 地区与家庭组排查](./docs/gemini-family-group-vs-personal.md) |
@@ -47,6 +48,6 @@ OpenAI 的礼品卡目前面向满足美国地区和美元账单条件的 ChatGP
 
 本手册由独立第三方订阅服务平台 **gptgemini** 编辑和维护。与 OpenAI、Anthropic、Google 和 Grok 服务方无隶属或授权代理关系。 [gptgemini 平台介绍](https://www.gptgemini.com/about)
 
-gptgemini 支持支付宝付款。要给自己的 ChatGPT 账号充值 Plus，可查看原号充值规格，核对你的账号是否符合当前订阅状态要求。公司需要中国大陆电子普通发票或对公人民币转账时，可在付款前确认开票主体、票种和订单条款。 [ChatGPT 规格说明](https://www.gptgemini.com/pricing/chatgpt) · [企业采购说明](https://www.gptgemini.com/enterprise)
+gptgemini 结账页按订单展示可用的支付宝或 USDT（BSC / BEP20）付款方式。要给自己的 ChatGPT 账号充值 Plus，可对照原号直充（卡密自助兑换、无需交出邮箱主密码）与成品号规格，查看实时人民币价格、库存与免注册游客查单入口。公司需要中国大陆电子普通发票或对公人民币转账时，可在付款前确认开票主体、票种和订单条款。 [ChatGPT 购买核验指南](https://www.gptgemini.com/blog/how-to-buy-chatgpt-plus) · [ChatGPT 实时价格](https://www.gptgemini.com/pricing/chatgpt) · [游客查单](https://www.gptgemini.com/guest/orders) · [质保与退款政策](https://www.gptgemini.com/legal/refund-and-delivery) · [企业采购说明](https://www.gptgemini.com/enterprise)
 
 欢迎通过 GitHub Issues 提交勘误。请附官方来源，或注明观察日期、购买渠道、套餐和错误提示，并移除账号、订单和支付信息。
