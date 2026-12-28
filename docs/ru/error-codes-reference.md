@@ -2,7 +2,7 @@
 
 > Обновлено: 2026-12-27 · 20 точных текстов ошибок (Card Declined, 3D Secure, HTTP 429 RESOURCE_EXHAUSTED, 5-hour limit, семейная группа Google).
 >
-> Интерактивный поиск: [Справочник ошибок gptgemini](https://www.gptgemini.com/ru-RU/errors) · Чистый Markdown: [https://www.gptgemini.com/ru-RU/errors.md](https://www.gptgemini.com/ru-RU/errors.md)
+> Интерактивный поиск: [Справочник ошибок gptgemini.com](https://www.gptgemini.com/ru-RU/errors) · Чистый Markdown: [https://www.gptgemini.com/ru-RU/errors.md](https://www.gptgemini.com/ru-RU/errors.md)
 
 [English Reference](../en/error-codes-reference.md) · [中文版](../error-codes-reference.md)
 
@@ -206,7 +206,7 @@
 - **Шаги проверки**:
   1. Проверьте почту на наличие официального письма от Anthropic.
   2. Подайте апелляцию через форму поддержки Anthropic и проверьте возврат по исходному каналу оплаты.
-  3. Если заказ оформлялся в gptgemini, сохраните номер заказа и скриншот и сверьте условия политики возврата.
+  3. Если заказ оформлялся в gptgemini.com, сохраните номер заказа и скриншот и сверьте условия политики возврата.
 - **Ссылки**: [Anthropic: вопросы по оплате и статусу аккаунта](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs) · [Подробное руководство](https://www.gptgemini.com/ru-RU/blog/claude-account-suspended-refund) · [Карточка на сайте](https://www.gptgemini.com/ru-RU/errors#claude-account-disabled)
 
 ### `Unable to verify phone number` / `Phone number already in use`
@@ -241,4 +241,4 @@
 
 ---
 
-Справочник поддерживается независимым магазином [gptgemini](https://www.gptgemini.com/ru-RU/about) (без аффилиации с OpenAI, Anthropic, Google и xAI). Актуальные тарифы в юанях (доступна оплата USDT / Alipay) — на [странице тарифов](https://www.gptgemini.com/ru-RU/pricing/chatgpt).
+Справочник поддерживается независимым магазином [gptgemini.com](https://www.gptgemini.com/ru-RU/about) (без аффилиации с OpenAI, Anthropic, Google и xAI). Актуальные тарифы в юанях (доступна оплата USDT / Alipay) — на [странице тарифов](https://www.gptgemini.com/ru-RU/pricing/chatgpt).

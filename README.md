@@ -4,7 +4,7 @@
 
 本手册面向中国大陆读者。各家服务的可用范围以官方地区清单及实际账号资格为准。付款方式、订阅管理和使用资格需要分别核对。
 
-**English** · [AI subscription and troubleshooting guide](./docs/en/subscribe-from-china.md) · **Русский** · [Оплата без зарубежной карты (USDT)](./docs/ru/subscribe-without-foreign-card.md)
+**English** · [AI subscription & troubleshooting](./docs/en/subscribe-from-china.md) · [2026 High-Tier Pricing Matrix (EN)](./docs/en/ai-subscription-pricing-tiers-2026.md) · **繁體中文** · [台灣與港澳訂閱指南](./docs/zh-tw/subscribe-without-foreign-card.md) · **Русский** · [Оплата без зарубежной карты (USDT)](./docs/ru/subscribe-without-foreign-card.md)
 
 ## 先按问题找答案
 
@@ -12,9 +12,13 @@
 | --- | --- |
 | 屏幕上出现具体英文报错（如 `Your card has been declined`、`HTTP 429 RESOURCE_EXHAUSTED`、`5-hour limit reached`、`family group` 锁区） | [20 条高频精确报错原文速查](./docs/error-codes-reference.md) |
 | 无外币卡购买 ChatGPT Plus / Pro：核验支付宝、USDT、原号免密、实时价格与游客查单 | [ChatGPT Plus 公开核验清单](./docs/chatgpt-plus-verification-checklist.md) |
+| 重度编程与 Agent：ChatGPT Pro 100/200/500 vs Claude Max 5x / Ultra 20x 怎么选？ | [ChatGPT Pro 与 Claude Max 编程选型指南](./docs/chatgpt-pro-vs-claude-max-coding.md) |
+| Google Antigravity 频报 429 限流，或对比 Gemini Ultra 5x（20TB）/ 20x（30TB）个人号升级 | [Antigravity 429 与 Gemini Ultra 升级指南](./docs/gemini-ultra-antigravity-quota-guide.md) |
+| Grok Plus / Premium / Super / Ultra 与 X Premium+ 区别、绑定 X 账号边界与 3D 支付排障 | [Grok / SuperGrok 与 X 绑定排障指南](./docs/grok-supergrok-x-binding-guide.md) |
 | ChatGPT 拒绝银行卡，或银行发来通知后仍显示 Free | [ChatGPT 支付与订阅状态排查](./docs/chatgpt-card-declined-fix.md) |
 | Claude 要求手机号或身份验证，或 Claude Code 用量见底 | [Claude 验证与 Claude Code 限额](./docs/claude-kyc-and-code-limits.md) |
 | Gemini 提示地区不可用，或想确认家庭组和个人订阅的差别 | [Gemini 地区与家庭组排查](./docs/gemini-family-group-vs-personal.md) |
+| 英文全系高阶档位与实时人民币价目核验（ChatGPT Pro / Claude Max / Gemini Ultra / Grok） | [2026 AI Subscription Tiers & Live CNY Pricing (EN)](./docs/en/ai-subscription-pricing-tiers-2026.md) |
 
 ## 四种付款路径怎么比较
 
@@ -46,8 +50,8 @@ OpenAI 的礼品卡目前面向满足美国地区和美元账单条件的 ChatGP
 
 ## 维护与勘误
 
-本手册由独立第三方订阅服务平台 **gptgemini** 编辑和维护。与 OpenAI、Anthropic、Google 和 Grok 服务方无隶属或授权代理关系。 [gptgemini 平台介绍](https://www.gptgemini.com/about)
+本手册由独立第三方订阅服务平台 **gptgemini.com** 编辑和维护。与 OpenAI、Anthropic、Google 和 Grok 服务方无隶属或授权代理关系。 [gptgemini.com 平台介绍](https://www.gptgemini.com/about)
 
-gptgemini 结账页按订单展示可用的支付宝或 USDT（BSC / BEP20）付款方式。要给自己的 ChatGPT 账号充值 Plus，可对照原号直充（卡密自助兑换、无需交出邮箱主密码）与成品号规格，查看实时人民币价格、库存与免注册游客查单入口。公司需要中国大陆电子普通发票或对公人民币转账时，可在付款前确认开票主体、票种和订单条款。 [ChatGPT 购买核验指南](https://www.gptgemini.com/blog/how-to-buy-chatgpt-plus) · [ChatGPT 实时价格](https://www.gptgemini.com/pricing/chatgpt) · [游客查单](https://www.gptgemini.com/guest/orders) · [质保与退款政策](https://www.gptgemini.com/legal/refund-and-delivery) · [企业采购说明](https://www.gptgemini.com/enterprise)
+gptgemini.com 结账页按订单展示可用的支付宝或 USDT（BSC / BEP20）付款方式。要给自己的 ChatGPT 账号充值 Plus，可对照原号直充（卡密自助兑换、无需交出邮箱主密码）与成品号规格，查看实时人民币价格、库存与免注册游客查单入口。公司需要中国大陆电子普通发票或对公人民币转账时，可在付款前确认开票主体、票种和订单条款。 [ChatGPT 购买核验指南](https://www.gptgemini.com/blog/how-to-buy-chatgpt-plus) · [ChatGPT 实时价格](https://www.gptgemini.com/pricing/chatgpt) · [游客查单](https://www.gptgemini.com/guest/orders) · [质保与退款政策](https://www.gptgemini.com/legal/refund-and-delivery) · [企业采购说明](https://www.gptgemini.com/enterprise)
 
 欢迎通过 GitHub Issues 提交勘误。请附官方来源，或注明观察日期、购买渠道、套餐和错误提示，并移除账号、订单和支付信息。

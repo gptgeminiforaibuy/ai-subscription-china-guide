@@ -24,4 +24,4 @@
 
 ## 换付款渠道前
 
-先确认原订单不会继续扣款，再核对新渠道是否支持你所在的地区和当前账号。从网页改为内购时，查看原订阅的到期与续费状态。通过第三方购买时，确认是给本人账号充值还是交付另一个账号，以及由谁处理发票与退款。 [ChatGPT 官方结账与内购说明](https://help.openai.com/en/articles/10421635-multicurrency-billing) · [gptgemini ChatGPT 规格说明](https://www.gptgemini.com/pricing/chatgpt)
+先确认原订单不会继续扣款，再核对新渠道是否支持你所在的地区和当前账号。从网页改为内购时，查看原订阅的到期与续费状态。通过第三方购买时，确认是给本人账号充值还是交付另一个账号，以及由谁处理发票与退款。 [ChatGPT 官方结账与内购说明](https://help.openai.com/en/articles/10421635-multicurrency-billing) · [gptgemini.com ChatGPT 规格说明](https://www.gptgemini.com/pricing/chatgpt)

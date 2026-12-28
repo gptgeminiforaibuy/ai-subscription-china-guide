@@ -13,9 +13,9 @@
 | 免注册查单 | 是否支持游客模式凭下单邮箱与查询密码查看订单、卡密或进度 | 无需在第三方商城注册完整账户 |
 | 售后、质保与独立声明 | 是否有独立政策页写明保障期限、退款口径、排除项，并声明与 OpenAI 无隶属关系 | 公开条款仅反映商家承诺，建议先测单月并保留订单凭证 |
 
-## 二、gptgemini 公开核验入口（示例）
+## 二、gptgemini.com 公开核验入口（示例）
 
-本仓库由独立第三方 AI 会员商城 **gptgemini**（与 OpenAI、Anthropic、Google、xAI 无隶属或授权关系）维护，对应 5 个核心公开核验页如下：
+本仓库由独立第三方 AI 会员商城 **gptgemini.com**（与 OpenAI、Anthropic、Google、xAI 无隶属或授权关系）维护，对应 5 个核心公开核验页如下：
 
 - 购买证据汇总指南：[ChatGPT Plus 购买指南（中）](https://www.gptgemini.com/blog/how-to-buy-chatgpt-plus) · [English Guide](https://www.gptgemini.com/en-US/blog/how-to-buy-chatgpt-plus)
 - 原号直充 / 卡密 / 成品号规格：[ChatGPT Plus 商品页](https://www.gptgemini.com/products/chatgpt-plus) · [English Product Page](https://www.gptgemini.com/en-US/products/chatgpt-plus)

@@ -2,7 +2,7 @@
 
 > Updated: 2026-12-27 · Covers 20 exact on-screen error strings across ChatGPT, Claude (Claude Code), Gemini (Antigravity), and Grok.
 >
-> Interactive searchable version: [gptgemini Error Reference](https://www.gptgemini.com/en-US/errors) · Clean Markdown mirror: [https://www.gptgemini.com/en-US/errors.md](https://www.gptgemini.com/en-US/errors.md)
+> Interactive searchable version: [gptgemini.com Error Reference](https://www.gptgemini.com/en-US/errors) · Clean Markdown mirror: [https://www.gptgemini.com/en-US/errors.md](https://www.gptgemini.com/en-US/errors.md)
 
 [阅读中文版报错原文速查](../error-codes-reference.md) · [Русская версия](../ru/error-codes-reference.md) · [Back to English guide](./subscribe-from-china.md)
 
@@ -206,7 +206,7 @@
 - **Verification steps**:
   1. Check your inbox for Anthropic's official notice to confirm an account hold rather than a usage cap.
   2. Submit Anthropic's official appeal form and check your original payment channel for any automatic refund.
-  3. If ordered through gptgemini, keep your order number and screenshot and review the SKU terms and refund policy.
+  3. If ordered through gptgemini.com, keep your order number and screenshot and review the SKU terms and refund policy.
 - **References**: [Anthropic: Paid plan billing and account FAQs](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs) · [Full guide](https://www.gptgemini.com/en-US/blog/claude-account-suspended-refund) · [Online entry](https://www.gptgemini.com/en-US/errors#claude-account-disabled)
 
 ### `Unable to verify phone number` / `Phone number already in use`
@@ -241,4 +241,4 @@
 
 ---
 
-Maintained by [gptgemini](https://www.gptgemini.com/en-US/about), an independent third-party AI subscription store with no affiliation with OpenAI, Anthropic, Google, or xAI. Check [Live Pricing & Plans](https://www.gptgemini.com/en-US/pricing/chatgpt) and order terms before paying.
+Maintained by [gptgemini.com](https://www.gptgemini.com/en-US/about), an independent third-party AI subscription store with no affiliation with OpenAI, Anthropic, Google, or xAI. Check [Live Pricing & Plans](https://www.gptgemini.com/en-US/pricing/chatgpt) and order terms before paying.

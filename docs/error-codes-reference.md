@@ -2,7 +2,7 @@
 
 > 更新日期：2026-12-27 · 收录 ChatGPT、Claude（含 Claude Code）、Gemini（含 Antigravity）与 Grok 订阅中 20 条高频屏幕报错原文。
 >
-> 在线粘贴检索版：[gptgemini 报错原文速查字典](https://www.gptgemini.com/errors) · 纯 Markdown 镜像：[https://www.gptgemini.com/errors.md](https://www.gptgemini.com/errors.md)
+> 在线粘贴检索版：[gptgemini.com 报错原文速查字典](https://www.gptgemini.com/errors) · 纯 Markdown 镜像：[https://www.gptgemini.com/errors.md](https://www.gptgemini.com/errors.md)
 
 [English Reference](./en/error-codes-reference.md) · [Русский справочник](./ru/error-codes-reference.md) · [返回总目录](../README.md)
 
@@ -241,4 +241,4 @@
 
 ---
 
-本文档由独立第三方 AI 订阅平台 [gptgemini](https://www.gptgemini.com/about) 维护，与 OpenAI、Anthropic、Google、xAI 无隶属或授权关系。具体套餐规格、付款方式与售后边界以对应商品页及[退款与交付政策](https://www.gptgemini.com/legal/refund-and-delivery)为准。
+本文档由独立第三方 AI 订阅平台 [gptgemini.com](https://www.gptgemini.com/about) 维护，与 OpenAI、Anthropic、Google、xAI 无隶属或授权关系。具体套餐规格、付款方式与售后边界以对应商品页及[退款与交付政策](https://www.gptgemini.com/legal/refund-and-delivery)为准。

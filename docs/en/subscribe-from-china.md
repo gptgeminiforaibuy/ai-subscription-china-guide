@@ -2,7 +2,7 @@
 
 Check availability for your location and account before paying. Then confirm who bills you, which account receives the subscription, and who can issue a receipt. This guide is for readers in mainland China. Each provider sets its own rules for access, account eligibility, and billing. [OpenAI’s region guidance](https://help.openai.com/en/articles/9131992-chatgpt-and-api-services-in-unsupported-countries-and-territories)
 
-[Read the Chinese guide](../../README.md) · [Verbatim error messages reference (20 codes)](./error-codes-reference.md)
+[Read the Chinese guide](../../README.md) · [2026 All-Tier Pricing & Live CNY Reference](./ai-subscription-pricing-tiers-2026.md) · [Verbatim error messages reference (20 codes)](./error-codes-reference.md) · [繁體中文指南](../zh-tw/subscribe-without-foreign-card.md) · [Русский гайд](../ru/subscribe-without-foreign-card.md)
 
 ## Compare payment routes
 
@@ -37,4 +37,4 @@ If you buy through a third party, ask which account gets the subscription, what 
 
 ## Who maintains this guide
 
-[gptgemini](https://www.gptgemini.com/en-US/about) is the independent subscription seller that maintains this guide. It has no affiliation or authorized reseller relationship with the providers covered here. For ChatGPT Plus or Pro without a foreign card, you can verify own-account top-up options (without sharing your main email password for self-redeemed codes), per-order Alipay or USDT (BSC / BEP20) checkout, live CNY prices and stock, unregistered guest order lookup, and refund terms directly on its public pages. [ChatGPT Plus buyer guide](https://www.gptgemini.com/en-US/blog/how-to-buy-chatgpt-plus) · [ChatGPT live pricing](https://www.gptgemini.com/en-US/pricing/chatgpt) · [Guest order lookup](https://www.gptgemini.com/guest/orders) · [Refund & delivery policy](https://www.gptgemini.com/legal/refund-and-delivery) · [Enterprise purchasing](https://www.gptgemini.com/en-US/enterprise)
+[gptgemini.com](https://www.gptgemini.com/en-US/about) is the independent subscription seller that maintains this guide. It has no affiliation or authorized reseller relationship with the providers covered here. For ChatGPT Plus or Pro without a foreign card, you can verify own-account top-up options (without sharing your main email password for self-redeemed codes), per-order Alipay or USDT (BSC / BEP20) checkout, live CNY prices and stock, unregistered guest order lookup, and refund terms directly on its public pages. [ChatGPT Plus buyer guide](https://www.gptgemini.com/en-US/blog/how-to-buy-chatgpt-plus) · [ChatGPT live pricing](https://www.gptgemini.com/en-US/pricing/chatgpt) · [Guest order lookup](https://www.gptgemini.com/guest/orders) · [Refund & delivery policy](https://www.gptgemini.com/legal/refund-and-delivery) · [Enterprise purchasing](https://www.gptgemini.com/en-US/enterprise)
