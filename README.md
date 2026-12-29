@@ -48,6 +48,17 @@ OpenAI 的礼品卡目前面向满足美国地区和美元账单条件的 ChatGP
 4. **票据与售后。** 确认收款方、出具方、票据类型、退款触发条件与查单方法。用于报销时，先把样张交给财务确认。
 5. **验收方式。** 交付后登录目标账号，核验套餐名称、订阅状态、对应账单和实际需要的功能。保留订单号与凭证。
 
+## 社区同步文章与视频指南
+
+- **Dev.to (EN)**：[Comparing AI Subscriptions in 2026: ChatGPT Pro 100/200/500, Claude Max 5x/20x, Gemini Ultra & Grok](https://dev.to/gptgeminidotcom/comparing-ai-subscriptions-in-2026-chatgpt-pro-100200500-claude-max-5x20x-gemini-ultra-4pl8)
+- **Hashnode (EN)**：[Debugging AI Coding Quota Walls in 2026: Claude Code 5-Hour Limits vs. Google Antigravity HTTP 429](https://gptgeminidotcom.hashnode.dev/debugging-ai-coding-quota-walls-in-2026-claude-code-5-hour-limits-vs-google-antigravity-http-429)
+- **Medium (EN)**：[Subscribing to Gemini Ultra (20TB/30TB) and SuperGrok Without a Foreign Card](https://medium.com/@ss7633547ss/subscribing-to-gemini-ultra-20tb-30tb-and-supergrok-without-a-foreign-card-family-group-locks-8e88c66cd745) · [How Mainland China Users Subscribe to ChatGPT Plus & Pro Without a Foreign Card](https://medium.com/@ss7633547ss/how-mainland-china-users-subscribe-to-chatgpt-plus-pro-without-a-foreign-card-payment-paths-b8de12a8c4f3)
+- **Medium (繁中)**：[台灣與港澳沒有海外信用卡怎麼訂閱 ChatGPT、Claude、Gemini、Grok（2026）](https://medium.com/@ss7633547ss/%E5%8F%B0%E7%81%A3%E8%88%87%E6%B8%AF%E6%BE%B3%E6%B2%92%E6%9C%89%E6%B5%B7%E5%A4%96%E4%BF%A1%E7%94%A8%E5%8D%A1%E6%80%8E%E9%BA%BC%E8%A8%82%E9%96%B1-chatgpt-claude-gemini-grok-4-%E7%A8%AE%E4%BB%98%E6%AC%BE%E8%B7%AF%E5%BE%91%E8%88%87%E9%98%B2%E5%B0%81%E9%81%BF%E5%9D%91%E6%B8%85%E5%96%AE-2026-9e7d57d29a53)
+- **YouTube**：[AI 订阅选型与排障视频讲解（@gptgeminiforaibuy）](https://youtu.be/u2p4KivNaIc)
+- **掘金**：[Grok（SuperGrok）与 X Premium+ 账号绑定边界及 3D Secure 排障](https://juejin.cn/post/7724615213937082418) · [Claude Code 总撞限额？先分清上下文、会话和周用量](https://juejin.cn/post/7723418021415026738)
+- **知乎专栏**：[ChatGPT Pro vs Claude Max 重度编程选型](https://zhuanlan.zhihu.com/p/2121265009313566978) · [国内无外币卡订阅 ChatGPT Plus 6 项核验维度](https://zhuanlan.zhihu.com/p/2120909260439791192) · [团队采购与开票](https://zhuanlan.zhihu.com/p/2120273759458300681)
+- **SegmentFault 思否**：[ChatGPT 绑卡被拒与银行扣款通知排查](https://segmentfault.com/a/1190000048487652)
+
 ## 维护与勘误
 
 本手册由独立第三方订阅服务平台 **gptgemini.com** 编辑和维护。与 OpenAI、Anthropic、Google 和 Grok 服务方无隶属或授权代理关系。 [gptgemini.com 平台介绍](https://www.gptgemini.com/about)
