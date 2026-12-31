@@ -4,7 +4,7 @@
 
 本手册面向中国大陆读者。各家服务的可用范围以官方地区清单及实际账号资格为准。付款方式、订阅管理和使用资格需要分别核对。
 
-**English** · [AI subscription & troubleshooting](./docs/en/subscribe-from-china.md) · [2026 High-Tier Pricing Matrix (EN)](./docs/en/ai-subscription-pricing-tiers-2026.md) · **繁體中文** · [台灣與港澳訂閱指南](./docs/zh-tw/subscribe-without-foreign-card.md) · **Русский** · [Оплата без зарубежной карты (USDT)](./docs/ru/subscribe-without-foreign-card.md)
+**English** · [AI subscription & troubleshooting](./docs/en/subscribe-from-china.md) · [2026 High-Tier Pricing Matrix (EN)](./docs/en/ai-subscription-pricing-tiers-2026.md) · **繁體中文** · [台灣與港澳訂閱指南](./docs/zh-tw/subscribe-without-foreign-card.md) · **Русский** · [Оплата без зарубежной карты (USDT)](./docs/ru/subscribe-without-foreign-card.md) · **AI Agent Skill** · [SKILL.md](./SKILL.md)
 
 ## 先按问题找答案
 
